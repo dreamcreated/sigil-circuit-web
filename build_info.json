@@ -1,0 +1,22 @@
+{
+    "app":  "SIGIL CIRCUIT",
+    "version":  "0.1.0-whitebox",
+    "godot_version":  "4.7.2-stable",
+    "preset":  "Web",
+    "mode":  "release",
+    "build_id":  "20261130T161915Z",
+    "built_at_utc":  "2026-11-30T16:19:15Z",
+    "git_sha":  "local",
+    "total_bytes":  45001278,
+    "files":  {
+                  "index.apple-touch-icon.png":  11944,
+                  "index.audio.position.worklet.js":  2973,
+                  "index.audio.worklet.js":  7298,
+                  "index.html":  6519,
+                  "index.icon.png":  5700,
+                  "index.js":  279815,
+                  "index.pck":  5150832,
+                  "index.png":  21443,
+                  "index.wasm":  39514754
+              }
+}
